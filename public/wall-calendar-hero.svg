@@ -1,0 +1,113 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#EDE3D7"/>
+  <rect x="42" y="42" width="1516" height="816" rx="44" fill="url(#bg)"/>
+  <circle cx="1332" cy="170" r="88" fill="#F4D8B8" fill-opacity="0.6"/>
+  <circle cx="196" cy="724" r="112" fill="#D7C7B4" fill-opacity="0.55"/>
+  <path d="M1031 227C1146 176 1298 192 1387 283C1450 347 1474 451 1452 562C1416 739 1269 804 1128 777C966 746 884 585 913 455C930 379 971 301 1031 227Z" fill="#C97B58"/>
+  <path d="M1247 248C1327 248 1392 311 1392 390V482C1392 641 1263 770 1104 770H1078C949 770 844 665 844 536V499C844 356 960 240 1103 240L1247 248Z" fill="#C97B58"/>
+  <path d="M997 341C1059 281 1155 245 1251 250C1329 254 1405 286 1451 350C1415 309 1362 284 1308 280C1186 271 1094 321 1035 413C994 477 985 564 1020 633C944 558 936 408 997 341Z" fill="#5E3E33"/>
+  <path d="M1048 365C1088 302 1186 260 1261 261C1330 262 1400 289 1435 353C1458 396 1455 450 1432 497C1413 536 1377 566 1339 592C1300 618 1260 639 1230 674C1205 703 1187 740 1180 778H1006C951 693 911 588 921 487C929 402 983 341 1048 365Z" fill="#37251F"/>
+  <path d="M1127 322C1190 297 1258 302 1314 330C1370 358 1412 410 1417 471C1422 529 1399 586 1363 632C1311 698 1227 745 1138 747C1048 749 972 696 940 617C919 565 917 505 936 453C966 373 1034 328 1127 322Z" fill="#F3C5A7"/>
+  <path d="M1083 455C1099 434 1127 421 1155 420C1180 418 1203 424 1220 440C1237 457 1244 481 1240 507C1234 548 1197 583 1157 591C1131 596 1105 593 1084 579C1062 563 1048 535 1047 508C1046 489 1056 470 1083 455Z" fill="#E8B396"/>
+  <path d="M1075 488C1112 505 1140 538 1152 578L1100 601C1086 559 1055 527 1018 513L1075 488Z" fill="#F3C5A7"/>
+  <path d="M1032 598C1055 574 1081 559 1115 554C1146 549 1176 554 1201 569C1239 593 1260 635 1259 680C1257 722 1236 761 1205 788H941C965 716 996 636 1032 598Z" fill="#E0A687"/>
+  <path d="M1014 791C1000 744 988 702 989 657C990 614 1005 572 1039 546C1076 518 1124 515 1166 529C1208 544 1243 576 1262 617C1287 672 1277 735 1253 788L1014 791Z" fill="#B86D4B"/>
+  <path d="M1136 430C1152 423 1171 422 1188 427C1206 432 1223 445 1228 466C1231 480 1226 495 1217 506C1207 518 1194 526 1181 532C1162 540 1140 545 1120 541C1100 537 1082 523 1078 503C1075 487 1082 470 1094 458C1106 446 1121 437 1136 430Z" fill="#F9DCC9"/>
+  <ellipse cx="1144" cy="466" rx="18" ry="12" fill="#37251F"/>
+  <ellipse cx="1253" cy="473" rx="18" ry="12" fill="#37251F"/>
+  <circle cx="1148" cy="467" r="5" fill="#FFF8F0"/>
+  <circle cx="1257" cy="474" r="5" fill="#FFF8F0"/>
+  <path d="M1187 517C1196 529 1195 547 1184 557C1172 566 1153 563 1143 550" stroke="#B76C58" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1214 610C1186 620 1150 619 1120 609" stroke="#A35646" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1093 420C1118 404 1152 401 1180 413" stroke="#37251F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M1220 419C1246 406 1278 407 1302 424" stroke="#37251F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M970 645C1013 611 1071 603 1120 624C1161 642 1195 677 1224 721L1161 782L898 782C905 740 929 678 970 645Z" fill="#9B5C45"/>
+  <path d="M1186 730C1220 680 1262 649 1308 641C1366 631 1424 660 1460 708C1493 752 1501 810 1480 858H1125C1134 814 1158 771 1186 730Z" fill="#9B5C45"/>
+  <path d="M1042 575C1066 553 1097 545 1126 550C1154 555 1179 575 1186 603C1192 625 1186 649 1178 671C1170 694 1161 716 1162 739C1162 754 1168 769 1178 780H1094C1074 738 1053 694 1039 648C1031 621 1024 592 1042 575Z" fill="#F3C5A7"/>
+  <path d="M1000 578C1037 553 1087 543 1129 557C1164 568 1191 595 1198 630C1202 651 1198 673 1190 692C1146 684 1105 664 1070 634C1040 609 1016 581 1000 578Z" fill="#EAB89A"/>
+  <path d="M976 583C996 568 1026 569 1045 585C1063 600 1068 628 1059 650C1052 668 1037 682 1022 694C1001 711 977 725 963 749C952 767 948 788 949 810H834C818 748 824 674 862 626C890 590 936 566 976 583Z" fill="#F3C5A7"/>
+  <path d="M946 603C969 593 998 599 1014 618C1028 636 1029 664 1019 685C1008 706 988 720 968 733C949 746 930 761 920 782H834C820 728 824 668 856 626C878 597 912 582 946 603Z" fill="#EAB89A"/>
+  <path d="M964 658C991 649 1014 654 1031 670C1045 683 1054 703 1058 723" stroke="#A35646" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1001 717C1022 704 1047 705 1066 718" stroke="#A35646" stroke-width="8" stroke-linecap="round"/>
+  <rect x="142" y="158" width="470" height="582" rx="30" fill="#FFFDF8"/>
+  <rect x="142" y="158" width="470" height="582" rx="30" stroke="#D8C8B4" stroke-width="4"/>
+  <rect x="142" y="158" width="470" height="120" rx="30" fill="#B88459"/>
+  <text x="186" y="232" fill="#FFF8EE" font-family="Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="7">APRIL</text>
+  <text x="472" y="232" fill="#FFF8EE" font-family="Arial, sans-serif" font-size="28" font-weight="700">2026</text>
+  <g fill="#87715A" font-family="Arial, sans-serif" font-size="17" font-weight="700">
+    <text x="186" y="322">SUN</text>
+    <text x="250" y="322">MON</text>
+    <text x="314" y="322">TUE</text>
+    <text x="378" y="322">WED</text>
+    <text x="441" y="322">THU</text>
+    <text x="505" y="322">FRI</text>
+    <text x="565" y="322">SAT</text>
+  </g>
+  <g stroke="#E6DDD1" stroke-width="2">
+    <path d="M176 346H578"/>
+    <path d="M176 418H578"/>
+    <path d="M176 490H578"/>
+    <path d="M176 562H578"/>
+    <path d="M176 634H578"/>
+    <path d="M176 706H578"/>
+    <path d="M233 298V706"/>
+    <path d="M297 298V706"/>
+    <path d="M361 298V706"/>
+    <path d="M425 298V706"/>
+    <path d="M489 298V706"/>
+    <path d="M553 298V706"/>
+  </g>
+  <g fill="#6B5A49" font-family="Arial, sans-serif" font-size="24" font-weight="700">
+    <text x="187" y="394">1</text>
+    <text x="251" y="394">2</text>
+    <text x="315" y="394">3</text>
+    <text x="379" y="394">4</text>
+    <text x="443" y="394">5</text>
+    <text x="507" y="394">6</text>
+    <text x="568" y="394">7</text>
+    <text x="187" y="466">8</text>
+    <text x="251" y="466">9</text>
+    <text x="308" y="466">10</text>
+    <text x="372" y="466">11</text>
+    <text x="436" y="466">12</text>
+    <text x="500" y="466">13</text>
+    <text x="564" y="466">14</text>
+    <text x="180" y="538">15</text>
+    <text x="244" y="538">16</text>
+    <text x="308" y="538">17</text>
+    <text x="372" y="538">18</text>
+    <text x="436" y="538">19</text>
+    <text x="500" y="538">20</text>
+    <text x="564" y="538">21</text>
+    <text x="180" y="610">22</text>
+    <text x="244" y="610">23</text>
+    <text x="308" y="610">24</text>
+    <text x="372" y="610">25</text>
+    <text x="436" y="610">26</text>
+    <text x="500" y="610">27</text>
+    <text x="564" y="610">28</text>
+  </g>
+  <rect x="436" y="371" width="52" height="28" rx="14" fill="#F0C47B"/>
+  <rect x="500" y="516" width="52" height="28" rx="14" fill="#DDA08E"/>
+  <rect x="372" y="588" width="52" height="28" rx="14" fill="#A5C3A8"/>
+  <g filter="url(#shadow)">
+    <rect x="338" y="90" width="174" height="92" rx="18" fill="#FFF3B6"/>
+    <text x="364" y="145" fill="#715316" font-family="Arial, sans-serif" font-size="24" font-weight="700">Think big</text>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="800" y1="42" x2="800" y2="858" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F2EA"/>
+      <stop offset="1" stop-color="#E8DBCC"/>
+    </linearGradient>
+    <filter id="shadow" x="316" y="72" width="218" height="136" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="10"/>
+      <feGaussianBlur stdDeviation="11"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.31 0 0 0 0 0.22 0 0 0 0 0.16 0 0 0 0.16 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+</svg>
